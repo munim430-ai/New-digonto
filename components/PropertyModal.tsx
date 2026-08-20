@@ -220,7 +220,7 @@ export const PropertyModal: React.FC<PropertyModalProps> = ({
                 <input
                   type="tel"
                   required
-                  placeholder="Phone Number (e.g. 01711...)"
+                  placeholder="Phone Number (e.g. 01941911517)"
                   value={tourPhone}
                   onChange={(e) => setTourPhone(e.target.value)}
                   className="bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-xs text-slate-200 focus:outline-none focus:border-amber-400"

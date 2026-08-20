@@ -89,7 +89,7 @@ export const SellerCTA: React.FC = () => {
                     <input
                       type="tel"
                       required
-                      placeholder="e.g. 01711000111"
+                      placeholder="e.g. 01941911517"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       className="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-xs text-slate-200 focus:outline-none focus:border-amber-400"

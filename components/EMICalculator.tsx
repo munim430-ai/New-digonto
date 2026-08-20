@@ -170,7 +170,7 @@ export const EMICalculator: React.FC = () => {
             </div>
 
             <a
-              href="https://wa.me/8801711000111?text=Hello%20New%20Diganto,%20I%20would%20like%20to%20get%20home%20loan%20advisory%20for%20a%20property."
+              href="https://wa.me/8801941911517?text=Hello%20New%20Diganto,%20I%20would%20like%20to%20get%20home%20loan%20advisory%20for%20a%20property."
               target="_blank"
               rel="noreferrer"
               className="w-full py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold text-xs uppercase tracking-wider text-center shadow-lg shadow-amber-500/20 transition-all block"

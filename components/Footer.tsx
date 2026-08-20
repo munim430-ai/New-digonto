@@ -35,11 +35,11 @@ export const Footer: React.FC = () => {
               </div>
               <div className="flex items-center space-x-2">
                 <Phone className="w-4 h-4 text-amber-400 shrink-0" />
-                <span>+880 1711-000111 / +880 2-9880011</span>
+                <span>+880 1941-911517</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Mail className="w-4 h-4 text-amber-400 shrink-0" />
-                <span>contact@newdiganto.com</span>
+                <span>munimm247@gmail.com</span>
               </div>
             </div>
           </div>

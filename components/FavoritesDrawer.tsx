@@ -95,7 +95,7 @@ export const FavoritesDrawer: React.FC<FavoritesDrawerProps> = ({
         {favoriteProperties.length > 0 && (
           <div className="p-6 border-t border-slate-800 bg-slate-950">
             <a
-              href={`https://wa.me/8801711000111?text=Hello%20New%20Diganto,%20I%20have%20saved%20${favoriteProperties.length}%20properties%20and%20would%20like%20to%20inquire.`}
+              href={`https://wa.me/8801941911517?text=Hello%20New%20Diganto,%20I%20have%20saved%20${favoriteProperties.length}%20properties%20and%20would%20like%20to%20inquire.`}
               target="_blank"
               rel="noreferrer"
               className="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs uppercase tracking-wider text-center block"
