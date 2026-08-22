@@ -26,11 +26,13 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-3">
           {/* Brand */}
           <div>
-            <img
-              src="/logo.png"
-              alt="New Diganto Logo"
-              className="h-10 w-auto object-contain"
-            />
+            <span className="inline-block rounded-xl bg-white p-1.5">
+              <img
+                src="/logo.png"
+                alt="New Diganto Logo"
+                className="h-14 w-auto object-contain"
+              />
+            </span>
             <div className="mt-4">
               <span className="text-xl font-bold tracking-tight">
                 NEW DIGONTO

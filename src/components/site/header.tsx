@@ -53,17 +53,19 @@ export default function Header() {
           Menu
         </button>
 
-        {/* Centered logo */}
+        {/* Centered logo — white card backing keeps it visible on the dark glass pill */}
         <Link
           href="/"
           aria-label="New Diganto — home"
           className="absolute left-1/2 -translate-x-1/2"
         >
-          <img
-            src="/logo.png"
-            alt="New Diganto Logo"
-            className="h-9 w-auto object-contain md:h-11"
-          />
+          <span className="block rounded-xl bg-white p-1.5 shadow-md shadow-forest-dark/30 transition-transform duration-300 hover:scale-105">
+            <img
+              src="/logo.png"
+              alt="New Diganto Logo"
+              className="h-12 w-auto object-contain md:h-14"
+            />
+          </span>
         </Link>
 
         {/* Inquire CTA */}
