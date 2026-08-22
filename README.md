@@ -20,7 +20,7 @@ A premium editorial-style real estate website for **New Diganto Real Estate Ltd.
 ```bash
 npm install
 npm run dev        # http://localhost:3000
-npm run build      # production build (standalone output)
+npm run build      # production build
 npm run start      # serve production build
 npm run check      # lint + typecheck + build
 ```
