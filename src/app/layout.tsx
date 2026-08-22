@@ -16,7 +16,7 @@ const displaySerif = Cormorant_Garamond({
 export const metadata: Metadata = {
   title: "New Diganto | Luxury Real Estate & Property Advisory in Bangladesh",
   description:
-    "New Diganto (নতুন দিগন্ত) - Premier luxury penthouses, lakeview apartments, land plots, and commercial spaces with verified legal titles across Dhaka.",
+    "New Diganto - Premier luxury penthouses, lakeview apartments, land plots, and commercial spaces with verified legal titles across Dhaka.",
   openGraph: {
     title: "New Diganto | Luxury Real Estate & Property Advisory in Bangladesh",
     description:

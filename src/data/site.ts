@@ -3,12 +3,11 @@
 
 export const SITE = {
   name: "New Diganto",
-  bengaliName: "নতুন দিগন্ত",
   tagline: "A New Horizon, A Fresh Beginning For Life",
   legalName: "New Diganto Real Estate Ltd.",
   heroBadge: "Bangladesh's Premier Luxury Real Estate Advisory",
   description:
-    "New Diganto (নতুন দিগন্ত) - Premier luxury penthouses, lakeview apartments, land plots, and commercial spaces with verified legal titles across Dhaka.",
+    "New Diganto - Premier luxury penthouses, lakeview apartments, land plots, and commercial spaces with verified legal titles across Dhaka.",
   phone: "+880 1941-911517",
   whatsapp: "8801941911517",
   email: "munimm247@gmail.com",
@@ -58,8 +57,8 @@ export const HERO_SLIDES = [
       "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=2000&q=85",
   },
   {
-    heading: "নতুন দিগন্ত",
-    sub: "আপনার স্বপ্নের ঠিকানা গড়ার নতুন দিগন্ত",
+    heading: "DHAKA'S FINEST ADDRESSES",
+    sub: "From the diplomatic luxury of Gulshan to the lakeview residences of Banani",
     image:
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85",
   },

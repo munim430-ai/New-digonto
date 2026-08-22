@@ -31,12 +31,9 @@ export default function Footer() {
               alt="New Diganto Logo"
               className="h-10 w-auto object-contain"
             />
-            <div className="mt-4 flex flex-wrap items-center gap-2">
+            <div className="mt-4">
               <span className="text-xl font-bold tracking-tight">
                 NEW DIGONTO
-              </span>
-              <span className="rounded-full border border-golden/40 px-2 py-0.5 text-xs text-golden">
-                {SITE.bengaliName}
               </span>
             </div>
             <p className="mt-3 text-sm text-sand/70">{SITE.tagline}</p>
